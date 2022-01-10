@@ -1,1 +1,7 @@
-Welcome to the Ampli-Anubis wiki!
+Bienvenidos a nuestra wiki👋
+
+En nuestra wiki encontraras toda la información, documentación, esquemas y fotografías de nuestro proyecto.
+
+Nuestro proyecto es un amplificador de válvulas, El AA1164 blackface Princeton Reverb es uno de los mejores amplificadores de guitarra jamás creados, pero es un amplificador complejo de construir y solucionar. Creé esta versión de Princeton Reverb con los circuitos de reverberación y trémolo eliminados para simplificar la construcción para el constructor de amplificadores de bricolaje. Pero por qué preguntas, el Princeton de cara negra (trémolo pero sin reverberación) está lo suficientemente cerca, ¿verdad? No, el Princeton tiene dos etapas de ganancia de preamplificador donde el Princeton Reverb tiene tres, lo que hace una diferencia significativa en la ganancia y el tono. Este amplificador está diseñado para darte exactamente lo que obtienes con un Princeton Reverb con trémolo y reverberación al mínimo. Dejé todos los componentes de reverberación y trémolo que filtran o colocan una carga en la señal para proporcionar exactamente el mismo tono que la reverberación de Princeton. Puede agregar un pedal de reverberación y trémolo de calidad como el Strymon Flint y tiene un Princeton Reverb simple de construir y mantener.
+
+![ESQUEMA](https://robrobinette.com/images/Guitar/AA1164/AA1164_Princeton_Reverb_Layout_Reverb_and_Tremolo_Deleted_small.png)
