@@ -22,3 +22,8 @@
 ###
 
 ![ESQUEMA](https://user-images.githubusercontent.com/94827116/148760328-eb93cc3c-85e0-4e67-acda-0a669d7af0b3.PNG)
+
+# ESQUEMA ORIGINAL PRINCETON AA1164D
+###
+
+![ESQUEMA](https://robrobinette.com/images/Guitar/AA1164/AA1164_Princeton_Reverb_Delete_Reverb_and_Tremolo_Schematic.jpg)
