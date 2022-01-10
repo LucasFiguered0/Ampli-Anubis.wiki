@@ -27,3 +27,6 @@
 ###
 
 ![ESQUEMA](https://robrobinette.com/images/Guitar/AA1164/AA1164_Princeton_Reverb_Delete_Reverb_and_Tremolo_Schematic.jpg)
+
+### ++info ✍ [ROBROBINETTE](https://robrobinette.com/AA1164_Princeton_Reverb_With_Reverb_and_Tremolo_Deleted.htm)
+
