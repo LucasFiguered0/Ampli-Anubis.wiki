@@ -1,0 +1,1 @@
+![PCB FOTO PRUEBA](https://drive.google.com/file/d/1dtT09yQmo9TDMaFb-jwRh3qS0sFKWKqZ/view?usp=sharing)
