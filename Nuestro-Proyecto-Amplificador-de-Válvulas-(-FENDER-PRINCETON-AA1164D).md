@@ -33,3 +33,8 @@ En la organización del proyecto utilizamos la plataforma ODOO para completar di
 
 ## PLACA EYELET BOARD
 ![https://user-images.githubusercontent.com/97434114/151756464-a81d78c3-b0e2-42bf-bb82-e474a4d1c554.jpg](https://user-images.githubusercontent.com/97434114/151756464-a81d78c3-b0e2-42bf-bb82-e474a4d1c554.jpg)
+
+## VALVULAS DE VACIO
+![https://user-images.githubusercontent.com/97434114/151759928-6e1b019b-3270-45de-8747-34b44ef0f62a.jpg](https://user-images.githubusercontent.com/97434114/151759928-6e1b019b-3270-45de-8747-34b44ef0f62a.jpg)
+
+![https://user-images.githubusercontent.com/97434114/151759928-6e1b019b-3270-45de-8747-34b44ef0f62a.jpg](https://user-images.githubusercontent.com/97434114/151759928-6e1b019b-3270-45de-8747-34b44ef0f62a.jpg)
