@@ -1,3 +1,13 @@
+### Nuestro Proyecto 🔊
+
+Nuestro proyecto comenzó con una investigación sobre los amplificadores de válvulas clásicos "Vintage", estos amplificadores son muy llamativos por su calidad de sonido que enriquece la reproducción sonora muy envolvente para el musico. 
+
+![https://user-images.githubusercontent.com/97434114/151752429-2910a01a-1838-4cd1-9952-faed05b34def.jpg](https://user-images.githubusercontent.com/97434114/151752429-2910a01a-1838-4cd1-9952-faed05b34def.jpg)
+
+![https://user-images.githubusercontent.com/97434114/151752352-25fd4400-203b-4d21-85d4-d6a71060360f.jpg](https://user-images.githubusercontent.com/97434114/151752352-25fd4400-203b-4d21-85d4-d6a71060360f.jpg)
+
+![https://user-images.githubusercontent.com/97434114/151752460-01981207-d9f1-410a-a5b9-7995a5462df8.jpg](https://user-images.githubusercontent.com/97434114/151752460-01981207-d9f1-410a-a5b9-7995a5462df8.jpg)
+
 ### Organización del proyecto✍
 
 En la organización del proyecto utilizamos la plataforma ODOO para completar diferentes tareas y dividirnos entre los tres el proyecto de una manera eficaz y sencilla.
