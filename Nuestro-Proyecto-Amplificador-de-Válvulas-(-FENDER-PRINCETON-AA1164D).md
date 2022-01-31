@@ -23,6 +23,13 @@ En la organización del proyecto utilizamos la plataforma ODOO para completar di
 ![Organización del proyecto](https://user-images.githubusercontent.com/94827116/148751088-5ea63438-9a45-440b-b2eb-b94e0a878686.jpg)
 
 
-### CHAPA DE ALUMINIO
+### ¡Nuestro gran comienzo!, tareas de ODOO: 
 
+## CHAPA DE ALUMINIO
 ![https://user-images.githubusercontent.com/97434114/151521820-1c6503f6-99a8-4f59-befe-f708b0fc0ec0.jpg](https://user-images.githubusercontent.com/97434114/151521820-1c6503f6-99a8-4f59-befe-f708b0fc0ec0.jpg)
+
+## PLACA ARDUINO NANO
+![https://user-images.githubusercontent.com/97434114/151756444-c2a70eb8-b5c5-470f-b9ae-122b40d74fb1.jpg](https://user-images.githubusercontent.com/97434114/151756444-c2a70eb8-b5c5-470f-b9ae-122b40d74fb1.jpg)
+
+## PLACA EYELET BOARD
+![https://user-images.githubusercontent.com/97434114/151756464-a81d78c3-b0e2-42bf-bb82-e474a4d1c554.jpg](https://user-images.githubusercontent.com/97434114/151756464-a81d78c3-b0e2-42bf-bb82-e474a4d1c554.jpg)
