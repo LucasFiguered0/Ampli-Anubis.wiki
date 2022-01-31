@@ -23,6 +23,6 @@ En la organización del proyecto utilizamos la plataforma ODOO para completar di
 ![Organización del proyecto](https://user-images.githubusercontent.com/94827116/148751088-5ea63438-9a45-440b-b2eb-b94e0a878686.jpg)
 
 
-### CHAPA DE ALIMUNIO
+### CHAPA DE ALUMINIO
 
 ![https://user-images.githubusercontent.com/97434114/151521820-1c6503f6-99a8-4f59-befe-f708b0fc0ec0.jpg](https://user-images.githubusercontent.com/97434114/151521820-1c6503f6-99a8-4f59-befe-f708b0fc0ec0.jpg)
