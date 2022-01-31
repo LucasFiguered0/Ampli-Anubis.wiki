@@ -8,4 +8,5 @@ En la organización del proyecto utilizamos la plataforma ODOO para completar di
 
 
 ### CHAPA DE ALIMUNIO
+
 ![https://user-images.githubusercontent.com/97434114/151521820-1c6503f6-99a8-4f59-befe-f708b0fc0ec0.jpg](https://user-images.githubusercontent.com/97434114/151521820-1c6503f6-99a8-4f59-befe-f708b0fc0ec0.jpg)
