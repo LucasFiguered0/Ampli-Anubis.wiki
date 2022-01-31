@@ -2,6 +2,8 @@
 
 Nuestro proyecto comenzó con una investigación sobre los amplificadores de válvulas clásicos "Vintage", estos amplificadores son muy llamativos por su calidad de sonido que enriquece la reproducción sonora muy envolvente para el musico. 
 
+Foto tomada en Fnac.
+
 ![https://user-images.githubusercontent.com/97434114/151752429-2910a01a-1838-4cd1-9952-faed05b34def.jpg](https://user-images.githubusercontent.com/97434114/151752429-2910a01a-1838-4cd1-9952-faed05b34def.jpg)
 
 ### Foto tomada en cash converters
