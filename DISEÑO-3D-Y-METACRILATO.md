@@ -7,3 +7,6 @@ Procedimos a llevar a cabo un diseño 3D de la idea que teníamos pensada para e
 ![https://user-images.githubusercontent.com/97515204/152945222-6698de1c-33ca-4107-b39d-c9af0cdb462f.png](https://user-images.githubusercontent.com/97515204/152945222-6698de1c-33ca-4107-b39d-c9af0cdb462f.png)
 
 ![https://user-images.githubusercontent.com/97515204/152944277-4843d3ee-1baa-45a7-9ae5-040cb5503a23.jpg](https://user-images.githubusercontent.com/97515204/152944277-4843d3ee-1baa-45a7-9ae5-040cb5503a23.jpg)
+
+
+link plano 3D: [https://www.tinkercad.com/things/5hVMJ6lUgMq-amplificador](https://www.tinkercad.com/things/5hVMJ6lUgMq-amplificador)
